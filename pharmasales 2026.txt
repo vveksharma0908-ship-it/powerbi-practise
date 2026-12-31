@@ -1,0 +1,25 @@
+Date,Quarter,City,Therapy,Brand,Company,Strength,Units_Sold,PTR_INR,MRP_INR,Discount_Pct,Net_Revenue_INR,Prescriber_Specialty
+2026-01-15,Q1,Indore,Cardiac,Neptaz 50,Mankind Pharma,50mg,140,420,560,12,51744,Cardiologist
+2026-01-22,Q1,Indore,Cardiac,Vymada 50,Novartis,50mg,95,780,1040,5,70395,Cardiologist
+2026-02-10,Q1,Jaipur,Cardiac,Azmarda 50,JB Pharma,50mg,120,490,650,10,52920,Cardiologist
+2026-02-18,Q1,Pune,Cardiac,Sacu V 50,Glenmark,50mg,110,460,610,11,45034,Cardiologist
+2026-03-05,Q1,Indore,Cardiac,Sacuval 50,Emcure,50mg,85,440,585,12,32912,General Physician
+2026-03-20,Q1,Bhopal,Diabetes,Glycomet-GP 1,USV,1mg,320,165,220,10,47520,Diabetologist
+2026-04-12,Q2,Indore,Cardiac,Neptaz 50,Mankind Pharma,50mg,165,420,560,12,60984,Cardiologist
+2026-04-25,Q2,Jaipur,Cardiac,Vymada 50,Novartis,50mg,105,780,1040,5,77805,Cardiologist
+2026-05-14,Q2,Pune,Cardiac,Azmarda 50,JB Pharma,50mg,135,490,650,10,59535,Cardiologist
+2026-05-28,Q2,Indore,Cardiac,Sacu V 50,Glenmark,50mg,98,460,610,10,40572,General Physician
+2026-06-11,Q2,Jaipur,Diabetes,Glycomet-GP 1,USV,1mg,350,165,220,12,50820,Diabetologist
+2026-06-24,Q2,Bhopal,Respiratory,Montair-LC,Cipla,10mg,280,190,255,8,48944,Pulmonologist
+2026-07-08,Q3,Indore,Cardiac,Neptaz 50,Mankind Pharma,50mg,190,420,560,14,68628,Cardiologist
+2026-07-19,Q3,Jaipur,Cardiac,Neptaz 50,Mankind Pharma,50mg,150,420,560,12,55440,Cardiologist
+2026-08-03,Q3,Pune,Cardiac,Vymada 50,Novartis,50mg,112,780,1040,6,82118,Cardiologist
+2026-08-21,Q3,Bhopal,Cardiac,Azmarda 50,JB Pharma,50mg,118,490,650,10,52038,Cardiologist
+2026-09-10,Q3,Indore,Diabetes,Glycomet-GP 1,USV,1mg,390,165,220,12,56628,Diabetologist
+2026-09-25,Q3,Pune,Respiratory,Montair-LC,Cipla,10mg,310,190,255,9,53599,Pulmonologist
+2026-10-09,Q4,Indore,Cardiac,Neptaz 50,Mankind Pharma,50mg,225,420,560,14,81270,Cardiologist
+2026-10-22,Q4,Jaipur,Cardiac,Azmarda 50,JB Pharma,50mg,148,490,650,11,64543,Cardiologist
+2026-11-05,Q4,Pune,Cardiac,Sacu V 50,Glenmark,50mg,130,460,610,12,52624,Cardiologist
+2026-11-18,Q4,Indore,Cardiac,Vymada 50,Novartis,50mg,108,780,1040,5,80028,Cardiologist
+2026-12-04,Q4,Bhopal,Cardiac,Sacuval 50,Emcure,50mg,105,440,585,13,40194,General Physician
+2026-12-19,Q4,Jaipur,Respiratory,Montair-LC,Cipla,10mg,360,190,255,10,61560,Pulmonologist
